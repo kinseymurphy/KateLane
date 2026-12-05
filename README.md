@@ -17,7 +17,8 @@ The project focuses on improving existing Shopify functionality, streamlining bu
 ## Team Members
 
 - Kinsey Murphy
-- [Additional team members]
+- Tamaya Thomas
+- Alana Strong
 
 ## Project Deliverables
 
